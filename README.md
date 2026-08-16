@@ -1,7 +1,7 @@
 # Awesome local LLM <img src="https://awesome.re/badge.svg"/> forked
 A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally
 
-## Table of Contents
+## Table of Cotents
 
 - [Inference platforms](#inference-platforms)
 - [Inference engines](#inference-engines)
